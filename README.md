@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Welcome to VRNexGen
 
-<!--
-**vijivrnexgen/vijivrnexgen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌐 About
 
-Here are some ideas to get you started:
+**VRNexGen** is a technology-driven platform focused on **Mainframe Modernization, DevOps, Cloud, and AI solutions**.
+We aim to help organizations transform legacy systems into modern, scalable, and efficient architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👥 Projects & The Contributors
+
+* **VRXLearn Backend**
+  * github: https://github.com/vijivrnexgen/VRXLearn-Backend
+  * Contributors: **Nagarjun R**
+  
+* **VRXLearn Frontend**
+  * github: https://github.com/vijivrnexgen/VRXLearn-Frontend
+  * Contributors: **Praveen Kumar Y, Lilith Vishwa G**
+
+* **VRX ResumeLens**
+  * github: https://github.com/vijivrnexgen/VRX-ResumeLens
+  * Contributors: **Karthick Pandi**
+    
+* **VRX EmailTool**
+  * github: https://github.com/vijivrnexgen/VRX-EmailTool
+  * Contributors: **Karthick Pandi**
+
+
+---
+
+## 🌍 Website
+
+https://vrnexgen1.com/
+
+---
