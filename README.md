@@ -25,6 +25,18 @@ We aim to help organizations transform legacy systems into modern, scalable, and
   * github: https://github.com/vijivrnexgen/VRX-EmailTool
   * Contributors: **Karthick Pandi**
 
+* **VRX Buddy Frontend**
+  * github: https://github.com/vijivrnexgen/VRX-Buddy
+  * Contributors: **Praveen Kumar Y**
+
+* **Migration Project**
+  * github: https://github.com/vijivrnexgen/Migration-Project
+  * Contributors: **Nagarjun R**
+
+* **VRXzMigGit Frontend**
+  * github: https://github.com/vijivrnexgen/VRX-zMigGit-Frontend
+  * Contributors: **Praveen Kumar Y**
+
 
 ---
 
